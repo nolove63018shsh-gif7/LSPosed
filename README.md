@@ -70,3 +70,4 @@ You can contribute translation [here](https://lsposed.crowdin.com/lsposed).
 ## License
 
 LSPosed is licensed under the **GNU General Public License v3 (GPL-3)** (http://www.gnu.org/copyleft/gpl.html).
+
